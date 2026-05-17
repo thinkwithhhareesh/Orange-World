@@ -1,0 +1,112 @@
+:root {
+  --primary: #FF8F00;
+  --primary-gradient: linear-gradient(135deg, #F57C00, #FF8F00, #FF4D6D);
+  --primary-glow: rgba(255, 143, 0, 0.4);
+  --bg-color: #E9E7E3;
+  --bg-card: #FFFFFF;
+  --text-main: #111111;
+  --text-muted: #555555;
+  --glass-border: rgba(0, 0, 0, 0.1);
+  --secondary-bg: #F3EFEA;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .orbitron {
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  background: var(--bg-card);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Neon Glow Utilities */
+.neon-text {
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 10px var(--primary-glow);
+}
+
+.neon-border {
+  border: 1px solid var(--primary);
+  box-shadow: 0 0 10px var(--primary-glow) inset, 0 0 10px var(--primary-glow);
+}
+
+.neon-button {
+  background: var(--secondary-bg);
+  color: var(--text-main);
+  border: 2px solid transparent;
+  background-image: linear-gradient(var(--secondary-bg), var(--secondary-bg)), var(--primary-gradient);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.neon-button:hover {
+  background: var(--primary-gradient);
+  color: #fff;
+  box-shadow: 0 0 15px var(--primary-glow);
+}
+
+.neon-button-solid {
+  background: var(--primary-gradient);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px var(--primary-glow);
+}
+
+.neon-button-solid:hover {
+  box-shadow: 0 6px 15px var(--primary-glow);
+  transform: translateY(-2px);
+}
+
+/* Layout Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 80px 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
